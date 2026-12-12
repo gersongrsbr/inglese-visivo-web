@@ -1,0 +1,106 @@
+{
+  "id": "INGLESE-VISIVO-PRO",
+  "oferta": "inglese-visivo-pro",
+  "producto": "Inglese Visivo PRO",
+  "pais": "IT",
+  "idioma": "it",
+  "moneda": "EUR",
+  "precio": "27,00 €",
+  "precio_ancla": "108,00 €",
+  "ahorro": "81,00 €",
+  "plataforma": "hotmart",
+  "oferta_validada": true,
+  "landing_profile": "editorial-tecnico-eu",
+  "dominio": "polyglotmaps.com",
+  "url_landing": "https://polyglotmaps.com/",
+  "url_checkout": "https://pay.hotmart.com/Q108285144K?off=yjgg36s6&checkoutMode=10",
+  "dominio_soporte": "polyglotmaps.com",
+  "email_soporte": "support@polyglotmaps.com",
+  "soporte_operativo_verificado": true,
+  "pixel_id": "1182131624216184",
+  "map2_workspace_id": "1a79645a-6263-46ab-a084-7c830f5fc25f",
+  "track_domain": "track.polyglotmaps.com",
+  "garantia_landing_dias": 14,
+  "garantia_hotmart_dias": 7,
+  "planes_frontend": {
+    "premium": {
+      "nombre": "Inglese Visivo PRO — Kit Completo",
+      "precio_venta_final_minor": 2700,
+      "precio_ancla_minor": 10800
+    }
+  },
+  "oferta_principal": {
+    "nombre": "Inglese Visivo PRO",
+    "precio_venta_final_minor": 2700,
+    "precio_ancla_minor": 10800
+  },
+  "order_bumps": [
+    {
+      "nombre": "Audio-Trainer Madrelingua PRO",
+      "precio_venta_final_minor": 990,
+      "precio_ancla_minor": 3960
+    },
+    {
+      "nombre": "Business & Professional English",
+      "precio_venta_final_minor": 990,
+      "precio_ancla_minor": 3960
+    },
+    {
+      "nombre": "Guida Anti-Panico",
+      "precio_venta_final_minor": 790,
+      "precio_ancla_minor": 3160
+    },
+    {
+      "nombre": "Workbook Interattivo 30 Giorni",
+      "precio_venta_final_minor": 790,
+      "precio_ancla_minor": 3160
+    }
+  ],
+  "upsells": [
+    {
+      "nombre": "L'Arsenale delle Frasi Pronte",
+      "precio_venta_final_minor": 3700,
+      "precio_tienda_minor": 9700,
+      "comparar_contra": "precio_de_tienda"
+    },
+    {
+      "nombre": "Master Executive English C-Level",
+      "precio_venta_final_minor": 4700,
+      "precio_tienda_minor": 14700,
+      "comparar_contra": "precio_de_tienda"
+    }
+  ],
+  "bonos": [
+    {"id": 1, "nombre": "Guida Tascabile per Viaggiare"},
+    {"id": 2, "nombre": "500 Frasi & Email di Lavoro"},
+    {"id": 3, "nombre": "Piano di Studio 24 Settimane"},
+    {"id": 4, "nombre": "100 Phrasal Verbs Illustrati"},
+    {"id": 5, "nombre": "150 Espressioni Idiomatiche"},
+    {"id": 6, "nombre": "Aggiornamenti a vita + Verbi Irregolari"}
+  ],
+  "config_checkout": {
+    "plataforma": "hotmart",
+    "plantilla": "kiwi",
+    "resumen": "Arriba de todo",
+    "imagen_producto_pct": 100,
+    "color_boton": "#00b837",
+    "barra_superior_candado": true,
+    "confianza": "Sellos",
+    "garantia_dias": 7,
+    "pago_expres": true,
+    "ubicacion_bonos": "catalogo_resumen",
+    "contador": "barra_horizontal_compacta",
+    "barra_compradores": true,
+    "posicion_barra_compradores": "Bajo el botón",
+    "bonos_catalogo_asignados": 6,
+    "campos_solicitados": ["email"],
+    "campos_comprador": ["email"],
+    "texto_boton": "Accedi subito a tutto",
+    "color_contador": "#5B1A2B",
+    "vat_included": false,
+    "d2_anticipation_on": true,
+    "klarna_sofort_on": true,
+    "coupons_enabled": false,
+    "phone_required": false
+  }
+}

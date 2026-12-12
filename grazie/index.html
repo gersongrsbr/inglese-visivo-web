@@ -1,257 +1,76 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-  <!-- UTMIFY Pure Tracking (Via Canonica 1 - CERO Meta Pixel directo en Web) -->
-  <script
-    src="https://cdn.utmify.com.br/scripts/utms/latest.js"
-    data-utmify-prevent-subids=""
-    async
-    defer
-  ></script>
-  <script>
-    window.pixelId = "6ae3f61fe1d93bfc2d9a3083";
-    var a = document.createElement("script");
-    a.setAttribute("async", "");
-    a.setAttribute("defer", "");
-    a.setAttribute("src", "https://cdn.utmify.com.br/scripts/pixel/pixel.js");
-    document.head.appendChild(a);
-  </script>
-
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Congratulazioni! Il tuo ordine è confermato — Inglese Visivo PRO</title>
   <meta name="robots" content="noindex, nofollow">
-  
-  <!-- Preconnect & Fonts -->
-  <link rel="preconnect" href="https://cdn.utmify.com.br" crossorigin>
-  <link rel="dns-prefetch" href="https://cdn.utmify.com.br">
+
+  <!-- MAP 2.0 First-Party Tracking (Zero UTMify) -->
+  <link rel="preload" as="script" href="https://connect.facebook.net/en_US/fbevents.js">
+  <script src="https://track.polyglotmaps.com/api/t/tracker.js?tid=1a79645a-6263-46ab-a084-7c830f5fc25f" async></script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
-  
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
   <style>
-    :root {
-      --primary: #7C3AED;
-      --primary-dark: #5B21B6;
-      --primary-light: #EDE9FE;
-      --text-dark: #18181B;
-      --text-muted: #71717A;
-      --bg: #F9F9F6;
-      --white: #FFFFFF;
-      --border: #E4E4E7;
-      --green: #16A34A;
-      --green-light: #DCFCE7;
-    }
-    
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-    
-    body {
-      font-family: 'Inter', -apple-system, sans-serif;
-      background-color: var(--bg);
-      color: var(--text-dark);
-      line-height: 1.6;
-      padding-bottom: 60px;
-    }
-    
-    .header {
-      background: var(--white);
-      border-bottom: 1px solid var(--border);
-      padding: 16px 20px;
-      text-align: center;
-    }
-    
-    .brand {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 1.25rem;
-      font-weight: 800;
-      color: var(--primary);
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-    }
-    
-    .container {
-      max-width: 640px;
-      margin: 32px auto 0;
-      padding: 0 20px;
-    }
-    
-    .card {
-      background: var(--white);
-      border-radius: 20px;
-      border: 1px solid var(--border);
-      padding: 32px 24px;
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
-      text-align: center;
-    }
-    
-    .success-icon {
-      width: 72px;
-      height: 72px;
-      background: var(--green-light);
-      color: var(--green);
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 36px;
-      margin: 0 auto 20px;
-    }
-    
-    h1 {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 1.75rem;
-      font-weight: 800;
-      margin-bottom: 12px;
-      color: var(--text-dark);
-    }
-    
-    .subtitle {
-      font-size: 1.05rem;
-      color: var(--text-muted);
-      margin-bottom: 28px;
-    }
-    
-    .steps-list {
-      text-align: left;
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-      margin-bottom: 32px;
-    }
-    
-    .step-item {
-      display: flex;
-      gap: 16px;
-      background: var(--bg);
-      padding: 18px;
-      border-radius: 14px;
-      border: 1px solid var(--border);
-    }
-    
-    .step-number {
-      width: 32px;
-      height: 32px;
-      background: var(--primary);
-      color: var(--white);
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 700;
-      font-size: 0.95rem;
-      flex-shrink: 0;
-    }
-    
-    .step-content h3 {
-      font-size: 1rem;
-      font-weight: 700;
-      margin-bottom: 4px;
-      color: var(--text-dark);
-    }
-    
-    .step-content p {
-      font-size: 0.9rem;
-      color: var(--text-muted);
-    }
-    
-    .btn-access {
-      display: block;
-      width: 100%;
-      background: var(--green);
-      color: var(--white);
-      text-decoration: none;
-      font-weight: 700;
-      font-size: 1.1rem;
-      padding: 18px 24px;
-      border-radius: 14px;
-      transition: background 0.2s ease;
-      box-shadow: 0 4px 14px rgba(22, 163, 74, 0.3);
-    }
-    
-    .btn-access:hover {
-      background: #15803D;
-    }
-    
-    .guarantee-note {
-      margin-top: 24px;
-      font-size: 0.85rem;
-      color: var(--text-muted);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-    }
-    
-    .support-box {
-      margin-top: 24px;
-      padding: 16px;
-      background: var(--primary-light);
-      border-radius: 12px;
-      font-size: 0.88rem;
-      color: var(--primary-dark);
-      text-align: center;
-    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:'Nunito Sans',system-ui,sans-serif;background:#FFF9F7;color:#3A1420;line-height:1.6;padding-bottom:60px}
+    .header{background:#fff;border-bottom:1px solid #E9DCCB;padding:16px 20px;text-align:center}
+    .brand{font-family:'Fraunces',Georgia,serif;font-size:21px;font-weight:700;color:#5B1A2B}
+    .container{max-width:620px;margin:28px auto 0;padding:0 18px}
+    .card{background:#fff;border-radius:22px;border:1.5px solid #E9DCCB;padding:30px 22px;box-shadow:0 10px 26px -16px rgba(91,26,43,.22);text-align:center}
+    .success-icon{width:68px;height:68px;background:#F1F8F1;color:#3F7A4A;border:2px solid #A9D1B1;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:800;margin:0 auto 18px}
+    h1{font-family:'Fraunces',Georgia,serif;font-size:clamp(24px,5vw,30px);font-weight:700;margin-bottom:10px;color:#5B1A2B}
+    .subtitle{font-size:16px;color:#6B4A52;margin-bottom:26px}
+    .steps-list{text-align:left;display:grid;gap:14px;margin-bottom:26px}
+    .step-item{display:flex;gap:14px;background:#FBF6EF;padding:16px;border-radius:14px;border:1px solid #E9DCCB}
+    .step-number{width:30px;height:30px;background:#5B1A2B;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;flex-shrink:0}
+    .step-content h3{font-size:15.5px;font-weight:800;margin-bottom:3px;color:#5B1A2B}
+    .step-content p{font-size:14px;color:#6B4A52}
+    .btn-access{display:block;width:100%;background:linear-gradient(180deg,#7FA886,#5E8A66);color:#fff;text-decoration:none;font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:18px;padding:16px 22px;border-radius:999px;box-shadow:0 6px 18px -8px rgba(70,110,78,.55)}
+    .support-box{margin-top:22px;padding:15px;background:#FBF6EF;border:1px solid #E9DCCB;border-radius:12px;font-size:14px;color:#3A1420}
+    .support-box a{color:#A92D55;font-weight:800}
+    .guarantee-note{margin-top:18px;font-size:13.5px;color:#6B4A52}
   </style>
 </head>
 <body>
-
-  <header class="header">
-    <div class="brand">
-      <span>✨</span> INGLESE VISIVO PRO™
-    </div>
-  </header>
-
+  <header class="header"><div class="brand">Inglese Visivo PRO</div></header>
   <main class="container">
     <div class="card">
       <div class="success-icon">✓</div>
       <h1>Congratulazioni per il tuo ordine!</h1>
-      <p class="subtitle">Il tuo acquisto è stato confermato con successo. Il tuo percorso verso la piena sicurezza in inglese inizia adesso.</p>
-
+      <p class="subtitle">Il tuo acquisto è confermato. Tutte le 300 mappe visive e i bonus inclusi sono già pronti per te.</p>
       <div class="steps-list">
         <div class="step-item">
           <div class="step-number">1</div>
           <div class="step-content">
-            <h3>Controlla la tua casella di posta</h3>
-            <p>Abbiamo inviato un'email di conferma con il link di accesso immediato ai tuoi materiali all'indirizzo che hai inserito durante il pagamento.</p>
+            <h3>Controlla la tua casella email</h3>
+            <p>Ti abbiamo inviato le istruzioni di accesso immediato sia da <strong>support@polyglotmaps.com</strong> sia da <strong>Hotmart</strong> all'indirizzo usato al checkout.</p>
           </div>
         </div>
-
         <div class="step-item">
           <div class="step-number">2</div>
           <div class="step-content">
-            <h3>Verifica spam o promozioni</h3>
-            <p>Se non trovi l'email entro 3 minuti, controlla la cartella <em>Spam</em> o <em>Promozioni</em> cercando come mittente <strong>Hotmart</strong> o <strong>Inglese Visivo PRO</strong>.</p>
+            <h3>Controlla Spam o Promozioni</h3>
+            <p>Se non vedi il messaggio entro 3 minuti, cerca <strong>Hotmart</strong> o <strong>Inglese Visivo PRO</strong> nella tua posta. Sull'estratto conto comparirà come <strong>HOTMART</strong>.</p>
           </div>
         </div>
-
         <div class="step-item">
           <div class="step-number">3</div>
           <div class="step-content">
-            <h3>Accesso diretto via Hotmart</h3>
-            <p>Puoi accedere ai tuoi contenuti in qualsiasi momento collegandoti alla piattaforma Hotmart con la stessa email utilizzata per l'acquisto.</p>
+            <h3>Accesso diretto ai tuoi file</h3>
+            <p>Puoi scaricare o consultare tutti i volumi PDF in qualsiasi momento dall'area riservata Hotmart con la stessa email dell'ordine.</p>
           </div>
         </div>
       </div>
-
-      <a href="https://consumer.hotmart.com/" class="btn-access" target="_blank" rel="noopener">
-        Accedi Subito ai Tuoi Contenuti →
-      </a>
-
+      <a href="https://consumer.hotmart.com/" class="btn-access" target="_blank" rel="noopener">Accedi subito ai tuoi contenuti →</a>
       <div class="support-box">
-        <strong>Hai bisogno di assistenza con il tuo ordine?</strong><br>
-        Il nostro supporto dedicato è a tua disposizione: rispondi direttamente all'email di acquisto per ricevere assistenza entro 24 ore.
+        <strong>Hai bisogno di aiuto con il tuo ordine?</strong><br>
+        Scrivici a <a href="mailto:support@polyglotmaps.com">support@polyglotmaps.com</a> e ti assisteremo entro poche ore.
       </div>
-
-      <div class="guarantee-note">
-        <span>🛡️</span> Acquisto protetto dalla nostra Garanzia Ufficiale di 7 Giorni 100% Soddisfatti o Rimborsati.
-      </div>
+      <div class="guarantee-note">🛡️ Acquisto tutelato da garanzia ufficiale e aggiornamenti inclusi a vita.</div>
     </div>
   </main>
-
 </body>
 </html>
