@@ -141,11 +141,10 @@ h1 em,h2 em,.h2 em{font-style:normal;color:inherit}
 
 /* Carrusel Dual Opuesto de Mappe Reali (.strip) */
 .strip{overflow:hidden;padding:14px 0 4px}
-.strip .track{display:flex;gap:14px;width:max-content;animation:stripL 88s linear infinite}
+.strip .track{display:flex;gap:14px;width:max-content;animation:mq 92s linear infinite;animation-play-state:running}
 .strip-rev{margin-top:10px}
-.strip-rev .track{animation-name:stripR;animation-duration:88s}
-@keyframes stripL{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
-@keyframes stripR{0%{transform:translateX(-50%)}100%{transform:translateX(0)}}
+.strip-rev .track{animation:mq 92s linear infinite reverse;animation-play-state:running}
+@keyframes mq{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
 .pz{flex:0 0 auto;width:248px;background:#fff;border:1.5px solid var(--crema-b);border-radius:14px;padding:8px;box-shadow:var(--s1);text-align:center}
 .pz img{width:100%;height:auto;aspect-ratio:900/636;object-fit:contain;border-radius:8px;background:#fff}
 .pz span{display:block;font-size:13px;font-weight:700;color:var(--bordo);margin-top:7px;line-height:1.3}
@@ -200,11 +199,7 @@ h1 em,h2 em,.h2 em{font-style:normal;color:inherit}
 .bono-regalo .regalo{position:absolute;top:-11px;right:10px;z-index:2;background-color:#14532D;background-image:linear-gradient(180deg,#166534,#14532D);color:#FFFFFF;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:5px 11px;box-shadow:0 2px 0 #0F3E21}
 .bono-regalo h3{color:#3F7A4A}
 
-/* Pagine reali (.sec-pd + .pd) */
-.sec-pd{padding-bottom:24px}
-.pd{overflow:hidden;margin-top:26px}
-.pd .track{display:flex;gap:14px;width:max-content;align-items:flex-start;animation:stripL 80s linear infinite}
-.pd img{height:280px;width:auto;max-width:none!important;flex:0 0 auto;border-radius:12px;border:1.5px solid var(--crema-b);box-shadow:var(--s1);cursor:default!important;pointer-events:none}
+/* Pagine reali legacy spacer cleanup */
 
 /* Grid Categorie 4x2 (.cats) */
 .cats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px}
@@ -369,44 +364,7 @@ h1 em,h2 em,.h2 em{font-style:normal;color:inherit}
   </div>
 </header>
 
-<section class="sec">
-  <div class="wrap c">
-    <div class="eyel">Ti suona familiare?</div>
-    <h2 class="h2">Hai studiato anni… <em>ma quando tocca parlare la mente va in bianco</em></h2>
-    <div class="dolor">
-      <div class="card"><div class="x">✕</div><h3>Panico in call o in viaggio</h3><p>Capisci quasi tutto quando leggi un'email, ma appena devi rispondere ad alta voce ti salga l'ansia e ti blocchi.</p></div>
-      <div class="card"><div class="x">✕</div><h3>Traduci parola per parola</h3><p>Dieci anni di tabelle scolastiche ti hanno abituato a tradurre mentalmente dall'italiano con esitazione continua.</p></div>
-      <div class="card"><div class="x">✕</div><h3>Phrasal Verbs impossibili</h3><p>Get up, get by, get over, look after: senza un collegamento visivo li confondi tutti dopo cinque minuti.</p></div>
-      <div class="card"><div class="x">✕</div><h3>Corsi da 150 € al mese</h3><p>Lezioni lunghe, abbonamenti costosi e app ripetitive che ti fanno ripartire sempre dal Present Simple.</p></div>
-    </div>
-    <p class="puente">Il problema non sei tu: è come te l'hanno insegnato. Il cervello elabora gli schemi visivi 60.000 volte più velocemente delle liste di regole.</p>
-  </div>
-</section>
-
-<section class="sec alt" id="ficha">
-  <div class="wrap">
-    <div class="c">
-      <div class="eyel">Il cuore del metodo</div>
-      <h2 class="h2">Così è fatta <em>ognuna</em> delle 300 mappe</h2>
-      <p class="sub">Una scheda completa a colpo d'occhio: tutto quello che ti serve per capire la regola, ricordare l'uso e parlare subito senza dubbi.</p>
-    </div>
-    <div class="ficha">
-      <div class="img"><img src="img/m3-ficha-cuore.webp" alt="Scheda reale di Inglese Visivo PRO con mappa visiva a colori, esempi ed esercizio" width="1400" height="991" loading="lazy"></div>
-      <div>
-        <ol>
-          <li><span><b>Obiettivo pratico in 3 secondi</b>sai subito a cosa serve quella struttura in una conversazione reale.</span></li>
-          <li><span><b>Ramificazioni neuro-associative a colori</b>colleghi immagini, contesto ed espressioni senza tradurre mentalmente.</span></li>
-          <li><span><b>Spiegazione essenziale in italiano semplice</b>zero gergo accademico inutile: vai dritto al punto.</span></li>
-          <li><span><b>Esempi di vita reale + Esercizio rapido</b>metti subito alla prova la regola e verifichi la soluzione corretta.</span></li>
-          <li><span><b>Avviso "Errore Comune degli Italiani"</b>ti mostra esattamente l'errore tipico che tutti fanno e come evitarlo per sempre.</span></li>
-        </ol>
-        <p class="honesto"><b>Chiarezza prima di tutto:</b> non è un corso video da 40 ore che finisci per abbandonare. È una biblioteca visiva in PDF A4 ad alta risoluzione da consultare su iPad, smartphone o stampata sulla scrivania in 15 minuti al giorno.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="sec">
+<section class="sec" id="schede-interne">
   <div class="wrap c">
     <div class="eyel">Uno sguardo alle schede interne</div>
     <h2 class="h2">300 mappe visive, <em>una più chiara dell'altra</em></h2>
@@ -433,10 +391,6 @@ h1 em,h2 em,.h2 em{font-style:normal;color:inherit}
   </div>
   <div class="strip strip-rev" aria-hidden="true">
     <div class="track">
-      <div class="pz"><img src="img/sheet-09.webp" alt="100 Phrasal Verbs illustrati" width="900" height="636" loading="lazy"><span>100 Phrasal Verbs illustrati</span></div>
-      <div class="pz"><img src="img/sheet-10.webp" alt="Phrasal Verbs con GET" width="900" height="636" loading="lazy"><span>Phrasal Verbs con GET</span></div>
-      <div class="pz"><img src="img/sheet-12.webp" alt="Annotare e compilare: write down vs fill in" width="900" height="636" loading="lazy"><span>Write down vs Fill in</span></div>
-      <div class="pz"><img src="img/sheet-14.webp" alt="Al ristorante: ordinare con sicurezza" width="900" height="636" loading="lazy"><span>Al ristorante: frasi pronte</span></div>
       <div class="pz"><img src="img/sheet-15.webp" alt="Wake up e Get up" width="900" height="636" loading="lazy"><span>Wake up · Get up</span></div>
       <div class="pz"><img src="img/sheet-18.webp" alt="Pronuncia naturale" width="900" height="636" loading="lazy"><span>Pronuncia naturale</span></div>
       <div class="pz"><img src="img/sheet-21.webp" alt="Al banco del check-in in aeroporto" width="900" height="636" loading="lazy"><span>Al banco del check-in</span></div>
@@ -449,9 +403,50 @@ h1 em,h2 em,.h2 em{font-style:normal;color:inherit}
       <div class="pz"><img src="img/sheet-18.webp" alt="Pronuncia naturale" width="900" height="636" loading="lazy"><span>Pronuncia naturale</span></div>
       <div class="pz"><img src="img/sheet-21.webp" alt="Al banco del check-in in aeroporto" width="900" height="636" loading="lazy"><span>Al banco del check-in</span></div>
       <div class="pz"><img src="img/sheet-22.webp" alt="In albergo e taxi" width="900" height="636" loading="lazy"><span>In albergo e indicazioni</span></div>
+      <div class="pz"><img src="img/sheet-09.webp" alt="100 Phrasal Verbs illustrati" width="900" height="636" loading="lazy"><span>100 Phrasal Verbs illustrati</span></div>
+      <div class="pz"><img src="img/sheet-10.webp" alt="Phrasal Verbs con GET" width="900" height="636" loading="lazy"><span>Phrasal Verbs con GET</span></div>
+      <div class="pz"><img src="img/sheet-12.webp" alt="Annotare e compilare: write down vs fill in" width="900" height="636" loading="lazy"><span>Write down vs Fill in</span></div>
+      <div class="pz"><img src="img/sheet-14.webp" alt="Al ristorante: ordinare con sicurezza" width="900" height="636" loading="lazy"><span>Al ristorante: frasi pronte</span></div>
     </div>
   </div>
   <p class="mas">+ oltre 280 mappe e schede ti aspettano dentro il pacchetto</p>
+</section>
+
+<section class="sec alt">
+  <div class="wrap c">
+    <div class="eyel">Ti suona familiare?</div>
+    <h2 class="h2">Hai studiato anni… <em>ma quando tocca parlare la mente va in bianco</em></h2>
+    <div class="dolor">
+      <div class="card"><div class="x">✕</div><h3>Panico in call o in viaggio</h3><p>Capisci quasi tutto quando leggi un'email, ma appena devi rispondere ad alta voce ti salga l'ansia e ti blocchi.</p></div>
+      <div class="card"><div class="x">✕</div><h3>Traduci parola per parola</h3><p>Dieci anni di tabelle scolastiche ti hanno abituato a tradurre mentalmente dall'italiano con esitazione continua.</p></div>
+      <div class="card"><div class="x">✕</div><h3>Phrasal Verbs impossibili</h3><p>Get up, get by, get over, look after: senza un collegamento visivo li confondi tutti dopo cinque minuti.</p></div>
+      <div class="card"><div class="x">✕</div><h3>Corsi da 150 € al mese</h3><p>Lezioni lunghe, abbonamenti costosi e app ripetitive che ti fanno ripartire sempre dal Present Simple.</p></div>
+    </div>
+    <p class="puente">Il problema non sei tu: è come te l'hanno insegnato. Il cervello elabora gli schemi visivi 60.000 volte più velocemente delle liste di regole.</p>
+  </div>
+</section>
+
+<section class="sec" id="ficha">
+  <div class="wrap">
+    <div class="c">
+      <div class="eyel">Il cuore del metodo</div>
+      <h2 class="h2">Così è fatta <em>ognuna</em> delle 300 mappe</h2>
+      <p class="sub">Una scheda completa a colpo d'occhio: tutto quello che ti serve per capire la regola, ricordare l'uso e parlare subito senza dubbi.</p>
+    </div>
+    <div class="ficha">
+      <div class="img"><img src="img/m3-ficha-cuore.webp" alt="Scheda reale di Inglese Visivo PRO con mappa visiva a colori, esempi ed esercizio" width="1400" height="991" loading="lazy"></div>
+      <div>
+        <ol>
+          <li><span><b>Obiettivo pratico in 3 secondi</b>sai subito a cosa serve quella struttura in una conversazione reale.</span></li>
+          <li><span><b>Ramificazioni neuro-associative a colori</b>colleghi immagini, contesto ed espressioni senza tradurre mentalmente.</span></li>
+          <li><span><b>Spiegazione essenziale in italiano semplice</b>zero gergo accademico inutile: vai dritto al punto.</span></li>
+          <li><span><b>Esempi di vita reale + Esercizio rapido</b>metti subito alla prova la regola e verifichi la soluzione corretta.</span></li>
+          <li><span><b>Avviso "Errore Comune degli Italiani"</b>ti mostra esattamente l'errore tipico che tutti fanno e come evitarlo per sempre.</span></li>
+        </ol>
+        <p class="honesto"><b>Chiarezza prima di tutto:</b> non è un corso video da 40 ore che finisci per abbandonare. È una biblioteca visiva in PDF A4 ad alta risoluzione da consultare su iPad, smartphone o stampata sulla scrivania in 15 minuti al giorno.</p>
+      </div>
+    </div>
+  </div>
 </section>
 
 <section class="sec arena">
@@ -659,34 +654,6 @@ h1 em,h2 em,.h2 em{font-style:normal;color:inherit}
 
     <div style="margin-top:32px;display:flex;justify-content:center">
       <a class="btn" href="https://pay.hotmart.com/Q108285144K?off=yjgg36s6&checkoutMode=10" data-trk-checkout="true" target="_self">Voglio iniziare oggi →</a>
-    </div>
-  </div>
-</section>
-
-<section class="sec sec-pd">
-  <div class="wrap c">
-    <div class="eyel">Così si vede dentro</div>
-    <h2 class="h2">Pagine <em>reali</em> del prodotto</h2>
-    <p class="sub">Anteprima diretta dei file PDF ad alta risoluzione che scarichi subito dopo l'ordine.</p>
-  </div>
-  <div class="pd">
-    <div class="track">
-      <img width="900" height="636" src="img/sheet-01.webp" alt="Pagina reale To be" loading="lazy">
-      <img width="900" height="636" src="img/sheet-02.webp" alt="Pagina reale Present simple" loading="lazy">
-      <img width="900" height="636" src="img/sheet-05.webp" alt="Pagina reale Comparativi" loading="lazy">
-      <img width="900" height="636" src="img/sheet-06.webp" alt="Pagina reale Would like" loading="lazy">
-      <img width="900" height="636" src="img/sheet-07.webp" alt="Pagina reale Verbi irregolari" loading="lazy">
-      <img width="900" height="636" src="img/sheet-12.webp" alt="Pagina reale Phrasal verbs write down" loading="lazy">
-      <img width="900" height="636" src="img/sheet-15.webp" alt="Pagina reale wake up e get up" loading="lazy">
-      <img width="900" height="636" src="img/sheet-21.webp" alt="Pagina reale Al banco del check-in" loading="lazy">
-      <img width="900" height="636" src="img/sheet-01.webp" alt="Pagina reale To be" loading="lazy">
-      <img width="900" height="636" src="img/sheet-02.webp" alt="Pagina reale Present simple" loading="lazy">
-      <img width="900" height="636" src="img/sheet-05.webp" alt="Pagina reale Comparativi" loading="lazy">
-      <img width="900" height="636" src="img/sheet-06.webp" alt="Pagina reale Would like" loading="lazy">
-      <img width="900" height="636" src="img/sheet-07.webp" alt="Pagina reale Verbi irregolari" loading="lazy">
-      <img width="900" height="636" src="img/sheet-12.webp" alt="Pagina reale Phrasal verbs write down" loading="lazy">
-      <img width="900" height="636" src="img/sheet-15.webp" alt="Pagina reale wake up e get up" loading="lazy">
-      <img width="900" height="636" src="img/sheet-21.webp" alt="Pagina reale Al banco del check-in" loading="lazy">
     </div>
   </div>
 </section>
